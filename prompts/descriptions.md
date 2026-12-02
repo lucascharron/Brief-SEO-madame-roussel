@@ -28,9 +28,12 @@ premiers samedis ».
 | Accueil | Artisan fleuriste à Blois depuis 1998 : bouquets de saison pour mariage, anniversaire ou deuil, livraison à Blois et environs, ateliers floraux. | Page d'accueil, catalogue | Accepté |
 | Bouquets | Bouquets de saison composés à la main à Blois : mariage, anniversaire, naissance, fête des mères ou deuil. À partir de 22 €. | Page Bouquets : texte, filtres, prix le plus bas | Vérifié |
 | Livraison | Livraison de fleurs à Blois et communes voisines, du mardi au samedi. Commande avant midi, livrée le jour même. Frais dès 6 €. | Page Livraison : introduction, tableau, délais | Vérifié |
-| Ateliers | Atelier floral à Blois, un samedi matin par mois : 6 participants maximum, fleurs et outils fournis, 45 € par personne. | Page Ateliers : « En pratique » | Vérifié |
-| Contact | Fleurs Roussel, 12 rue du Commerce à Blois. Ouvert du mardi au samedi, de 9 h 30 à 19 h. Téléphone : 02 54 00 00 00. | Page Contact, message de la cliente | Vérifié |
-| Mentions légales | Mentions légales du site Fleurs Roussel, fleuriste à Blois : éditeur, hébergeur, données personnelles et crédits. | Page Mentions légales | Vérifié |
+| Ateliers | Atelier floral à Blois, à la boutique, un samedi matin par mois : 6 participants maximum, fleurs et outils fournis, 45 € par personne. | Page Ateliers : « En pratique » | Vérifié |
+| Contact | Fleurs Roussel, 12 rue du Commerce, dans le centre historique de Blois. Ouvert du mardi au samedi, de 9 h 30 à 19 h. Téléphone : 02 54 00 00 00. | Page Contact, message de la cliente | Vérifié |
+| Mentions légales | Mentions légales du site Fleurs Roussel, artisan fleuriste à Blois : éditeur, hébergeur, données personnelles et crédits des illustrations. | Page Mentions légales | Vérifié |
+
+Le 2 décembre, les descriptions d'Ateliers, Contact et Mentions légales ont été allongées pour atteindre le
+repère du mémo (120 à 155 caractères), puis revalidées.
 
 ## 2. Descriptions et textes alternatifs des bouquets
 

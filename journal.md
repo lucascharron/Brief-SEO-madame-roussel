@@ -102,3 +102,12 @@ Pour chaque étape : ce que j'ai fait, ce que j'ai compris, ce qui m'a bloqué, 
   réparé une erreur de son script dans l'audit, fait les commits.
 - **Compris :**
 - **Prochaine étape :** corrections P2.
+
+### Catalogue, partage et données structurées
+
+- **Fait :** constats 4, 6 à 10, 13 à 18 et 20 à 22 corrigés. Test des résultats enrichis réussi.
+  Descriptions des bouquets vérifiées. Trois meta descriptions allongées.
+- **IA :** a appliqué les corrections à ma demande, rédigé les textes des bouquets, testé le filtre,
+  ajouté Open Graph, JSON-LD et les `canonical` en suivant le mémo, fait les commits.
+- **Compris :**
+- **Prochaine étape :** Lighthouse « après » et message à la cliente.

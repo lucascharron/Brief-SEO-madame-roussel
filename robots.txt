@@ -1,3 +1,5 @@
-# Préproduction : ne pas indexer
+# Fleurs Roussel : tout le site peut être exploré
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://fleurs-roussel.fr/sitemap.xml

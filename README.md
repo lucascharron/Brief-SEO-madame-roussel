@@ -28,7 +28,7 @@ Les styles sont déjà compilés dans `dist/output.css`. Après avoir ajouté un
 | `ateliers.html` | Ateliers de composition florale |
 | `contact.html` | Adresse, horaires, téléphone |
 | `mentions-legales.html` | Mentions légales |
-| `js/catalogue.js` | Affiche le catalogue et le filtre par occasion |
+| `js/catalogue.js` | Filtre le catalogue par occasion |
 | `data/bouquets.json` | Les bouquets et les occasions |
 | `images/` | Logo, icônes, photo d'accueil, visuels des bouquets |
 | `robots.txt` | Consignes pour les robots des moteurs de recherche |
@@ -36,4 +36,7 @@ Les styles sont déjà compilés dans `dist/output.css`. Après avoir ajouté un
 
 ## Catalogue
 
-Le catalogue est affiché en JavaScript à partir de `data/bouquets.json`. Les champs `description` et `alt` sont vides : Madame Roussel a donné ses notes dans le champ `notes` de chaque bouquet, les textes restent à rédiger.
+Les bouquets sont écrits dans `bouquets.html`, pour être lisibles sans JavaScript. `js/catalogue.js` ajoute
+le filtre par occasion à partir de la liste `occasions` de `data/bouquets.json`.
+
+Pour modifier un bouquet (nom, prix, texte), mettre à jour `bouquets.html` **et** `data/bouquets.json`.

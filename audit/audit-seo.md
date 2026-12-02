@@ -44,8 +44,8 @@ Priorités : **P1** empêche l'indexation, **P2** gêne le classement ou la comp
 | 13 | P2 | Livraison | Niveaux de titres sautés : des `h4` suivent directement le `h1` | `livraison.html`, `h1` ligne 40 ; `h4` lignes 45, 56 et 59 | Les trois `h4` deviennent des `h2` | `fix: hiérarchiser les titres des pages` |
 | 14 | P2 | Livraison | Un lien ne dit pas où il mène | `livraison.html`, ligne 60 : « cliquez ici » | Lien « contactez la boutique » | `fix: rendre les liens explicites` |
 | 15 | P2 | Bouquets | Le catalogue n’existe qu’avec JavaScript : sans lui, aucun bouquet, prix ni image | `bouquets.html`, ligne 48 : `<ul id="liste-bouquets">` vide, remplie par `js/catalogue.js` ; [capture sans JavaScript](captures/bouquets-sans-javascript.png) | | |
-| 16 | P2 | Bouquets | Aucun des 12 bouquets n’a de description | `data/bouquets.json` : `"description": ""` | | |
-| 17 | P2 | Bouquets | Les images des bouquets du catalogue n’ont pas de texte alternatif | `data/bouquets.json` : `"alt": ""` ; `js/catalogue.js`, ligne 16 : `alt="${bouquet.alt}"` | | |
+| 16 | P2 | Bouquets | Aucun des 12 bouquets n’a de description | `data/bouquets.json` : `"description": ""` | 12 descriptions rédigées à partir des notes, vérifiées (`prompts/descriptions.md`) | `feat: ajouter les descriptions et textes alternatifs des bouquets` |
+| 17 | P2 | Bouquets | Les images des bouquets du catalogue n’ont pas de texte alternatif | `data/bouquets.json` : `"alt": ""` ; `js/catalogue.js`, ligne 16 : `alt="${bouquet.alt}"` | 12 textes alternatifs décrivant les illustrations, vérifiés | `feat: ajouter les descriptions et textes alternatifs des bouquets` |
 | 18 | P2 | Bouquets | Le fichier public du catalogue contient des notes internes : informations personnelles sur une cliente et offre périmée | `data/bouquets.json`, champ `notes` de « Roses anciennes » (ligne 59) et de « Douceur de maman » (ligne 84) | | |
 | 19 | P2 | Tout le site | Pas de sitemap : la liste des pages n'est pas fournie aux robots | `http://localhost:8080/sitemap.xml` répond 404 ; `robots.txt` n'en indique aucun ; [capture](captures/sitemap-404.png) | `sitemap.xml` créé avec les six pages ; déjà indiqué dans `robots.txt` (constat 1) | `feat: ajouter le sitemap.xml` |
 | 20 | P3 | Les six pages | Pas de balises Open Graph : un partage sur Facebook n’affiche ni image ni texte | Aucun `og:` dans le code source ; message de la cliente | | |
@@ -56,3 +56,4 @@ Les captures vont dans `audit/captures/`.
 ## 4. Questions pour la cliente
 
 - « Soleil d’automne » (septembre à novembre) et « Pivoine poudrée » (mai et juin) restent proposés à la commande hors saison : faut-il les masquer ou indiquer leur période ?
+- Certaines illustrations ne correspondent pas au produit : « Orchidée blanche » ne montre pas d’orchidée et « Blanc pur » contient une fleur jaune. Avez-vous des photos de vos bouquets ?

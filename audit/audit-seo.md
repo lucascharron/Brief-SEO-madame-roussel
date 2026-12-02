@@ -23,8 +23,7 @@ Réglages (identiques avant et après) : Lighthouse 13.5.0, mode Navigation, app
 | Contact | 100 | 100 | 66 | 100 | 100 | 100 |
 | Mentions légales | 100 | 100 | 66 | 100 | 100 | 100 |
 
-Les rapports « après » de Livraison, Ateliers, Contact et Mentions légales ont été mesurés avant le changement
-de chargement des polices (constat 24), et celui de Bouquets avant le constat 26.
+Tous les rapports « après » correspondent à la version finale du site.
 
 Sur Bouquets, les points restants du rapport sont indicatifs (non notés) ; l’absence de compression dépend du serveur.
 
@@ -57,7 +56,7 @@ Priorités : **P1** empêche l'indexation, **P2** gêne le classement ou la comp
 | 23 | P3 | Bouquets | Après la correction 15, les filtres apparaissaient après coup et faisaient bouger la liste (CLS 0,132) | Mesure intermédiaire Lighthouse : élément déplacé `ul#liste-bouquets`, performance 94 | Boutons écrits dans le HTML et masqués sans JavaScript : CLS 0,029, performance 99 ([rapport](lighthouse-apres/bouquets.html)) | `fix: éviter le décalage des filtres sur la page bouquets` |
 | 24 | P3 | Les six pages | La feuille Google Fonts bloquait le premier affichage | Rapports Lighthouse du commit `4c94d6b`, « Requêtes de blocage du rendu » : environ 0,8 s pour la feuille de polices | Polices préchargées puis appliquées sans bloquer, avec repli `noscript` | `fix: charger les polices sans bloquer l’affichage` |
 | 25 | P3 | Accueil | L’image principale pouvait encore être allégée | Rapport accueil du commit `4c94d6b`, « Améliorer l’affichage des images » : 56 Kio à économiser | WebP en 1200 et 720 px (28 ko et 14 ko) avec `srcset` ; performance 100 ([rapport](lighthouse-apres/accueil.html)) | `fix: servir l’image d’accueil en WebP selon la taille d’écran` |
-| 26 | P3 | Bouquets | La première image, plus gros élément visible, n’était pas prioritaire | [Rapport bouquets](lighthouse-apres/bouquets.html), « Détection de la requête LCP » : `fetchpriority=high` à appliquer | `fetchpriority="high"` ajouté ; effet non remesuré | `fix: charger en priorité la première image des bouquets` |
+| 26 | P3 | Bouquets | La première image, plus gros élément visible, n’était pas prioritaire | [Rapport bouquets](lighthouse-apres/bouquets.html), « Détection de la requête LCP » : `fetchpriority=high` à appliquer | `fetchpriority="high"` ajouté ; point validé dans le nouveau rapport, performance inchangée à 99 | `fix: charger en priorité la première image des bouquets` |
 | 20 | P3 | Les six pages | Pas de balises Open Graph : un partage sur Facebook n’affiche ni image ni texte | Aucun `og:` dans le code source ; message de la cliente | Balises Open Graph sur les six pages (titre, description, adresse, image) | `feat: ajouter les balises Open Graph` |
 | 21 | P3 | Tout le site | Pas de données structurées décrivant la boutique | Aucun `ld+json` dans le code source | Bloc JSON-LD `Florist` sur l’accueil (adresse, téléphone, horaires) ; test des résultats enrichis : 2 éléments valides, aucune erreur ([capture](captures/test-resultats-enrichis.png)) | `feat: ajouter les données structurées Florist` |
 

@@ -125,4 +125,5 @@ Pour chaque étape : ce que j'ai fait, ce que j'ai compris, ce qui m'a bloqué, 
   Accueil mesuré à 100, Bouquets à 99 avant la dernière modification.
 - **IA :** analyse des rapports, corrections et tests, commits.
 - **Compris :**
-- **Reste :** remesurer Bouquets, Livraison, Ateliers, Contact et Mentions légales sur la version finale.
+- **Fin :** les six rapports « après » mesurés en mobile sur la version finale : performance 99 à 100,
+  accessibilité et SEO à 100. Cinq mesures faites d'abord en mode ordinateur ont été refaites.

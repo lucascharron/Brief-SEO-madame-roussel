@@ -118,3 +118,11 @@ Pour chaque étape : ce que j'ai fait, ce que j'ai compris, ce qui m'a bloqué, 
   pages ; performance de 99 à 100, sans baisse. Le décalage sur Bouquets (CLS 0,132, constat 23) a été corrigé : 0,029.
 - **IA :** lecture des rapports, tableau des scores, rédaction du message à la cliente (à relire).
 - **Compris :**
+
+### Peaufinage des performances
+
+- **Fait :** constats 24 à 26 (polices, image WebP, priorité de la première image des bouquets).
+  Accueil mesuré à 100, Bouquets à 99 avant la dernière modification.
+- **IA :** analyse des rapports, corrections et tests, commits.
+- **Compris :**
+- **Reste :** remesurer Bouquets, Livraison, Ateliers, Contact et Mentions légales sur la version finale.

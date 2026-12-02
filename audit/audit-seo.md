@@ -30,7 +30,7 @@ Priorités : **P1** empêche l'indexation, **P2** gêne le classement ou la comp
 | N° | Priorité | Page | Constat | Preuve | Correction apportée | Commit |
 |:-:|:-:|:--|:--|:--|:--|:--|
 | 1 | P1 | Tout le site | Les robots n'ont le droit d'explorer aucune page | `robots.txt`, ligne 3 : `Disallow: /` ; [rapport accueil](lighthouse-avant/accueil.html) ; [capture](captures/accueil-seo.png) | `robots.txt` : `Allow: /` et adresse du sitemap | `fix: autoriser l’exploration du site dans robots.txt` |
-| 2 | P1 | Accueil | La page demande à ne pas être indexée | `index.html`, ligne 8 : `<meta name="robots" content="noindex, nofollow">` ; [capture](captures/accueil-seo.png) | | |
+| 2 | P1 | Accueil | La page demande à ne pas être indexée | `index.html`, ligne 8 : `<meta name="robots" content="noindex, nofollow">` ; [capture](captures/accueil-seo.png) | Balise `meta robots` supprimée | `fix: retirer le noindex de la page d’accueil` |
 | 3 | P1 | Accueil | L'adresse officielle (canonical) pointe vers le site de test | `index.html`, ligne 9 : `<link rel="canonical" href="https://preprod.fleurs-roussel.fr/">` | | |
 | 4 | P2 | Accueil | La grande image n'a pas de texte de remplacement | `index.html`, ligne 55 : `<img src="images/accueil.jpg" class="w-full rounded-3xl">` ; [rapport accueil](lighthouse-avant/accueil.html) ; [capture](captures/accueil-seo.png) | | |
 | 5 | P2 | Accueil | Le titre et la description ne disent ni le métier ni la ville | `index.html`, lignes 6 et 7 : `<title>Accueil</title>`, `content="Bienvenue sur le site de Fleurs Roussel."` ; [capture](captures/accueil-title-description.png) | | |

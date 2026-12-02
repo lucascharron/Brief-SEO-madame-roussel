@@ -22,6 +22,8 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="1200">
   <meta property="og:image:alt" content="Illustration d'un vase vert avec un bouquet de fleurs colorées">
+  <!-- Sans JavaScript, les filtres ne servent à rien : on les masque -->
+  <noscript><style>#zone-filtres { display: none; }</style></noscript>
 </head>
 <body class="bg-white text-encre antialiased">
 
@@ -53,9 +55,19 @@
         <p class="mt-4 max-w-2xl text-encre/80">
           Tous nos bouquets sont composés à la main, le jour de la livraison, avec des fleurs de saison.
         </p>
-        <fieldset id="zone-filtres" class="mt-8" hidden>
+        <fieldset id="zone-filtres" class="mt-8">
           <legend class="mb-2 font-semibold">Filtrer par occasion</legend>
-            <div id="filtres" class="flex flex-wrap gap-2"></div>
+            <div id="filtres" class="flex flex-wrap gap-2">
+              <button type="button" data-occasion="toutes" class="rounded-full border-2 border-framboise px-4 py-1 text-sm font-semibold text-framboise aria-pressed:bg-framboise aria-pressed:text-white" aria-pressed="true">Toutes</button>
+              <button type="button" data-occasion="anniversaire" class="rounded-full border-2 border-framboise px-4 py-1 text-sm font-semibold text-framboise aria-pressed:bg-framboise aria-pressed:text-white" aria-pressed="false">Anniversaire</button>
+              <button type="button" data-occasion="amour" class="rounded-full border-2 border-framboise px-4 py-1 text-sm font-semibold text-framboise aria-pressed:bg-framboise aria-pressed:text-white" aria-pressed="false">Amour</button>
+              <button type="button" data-occasion="merci" class="rounded-full border-2 border-framboise px-4 py-1 text-sm font-semibold text-framboise aria-pressed:bg-framboise aria-pressed:text-white" aria-pressed="false">Merci</button>
+              <button type="button" data-occasion="plaisir" class="rounded-full border-2 border-framboise px-4 py-1 text-sm font-semibold text-framboise aria-pressed:bg-framboise aria-pressed:text-white" aria-pressed="false">Pour le plaisir</button>
+              <button type="button" data-occasion="mariage" class="rounded-full border-2 border-framboise px-4 py-1 text-sm font-semibold text-framboise aria-pressed:bg-framboise aria-pressed:text-white" aria-pressed="false">Mariage</button>
+              <button type="button" data-occasion="naissance" class="rounded-full border-2 border-framboise px-4 py-1 text-sm font-semibold text-framboise aria-pressed:bg-framboise aria-pressed:text-white" aria-pressed="false">Naissance</button>
+              <button type="button" data-occasion="fete-des-meres" class="rounded-full border-2 border-framboise px-4 py-1 text-sm font-semibold text-framboise aria-pressed:bg-framboise aria-pressed:text-white" aria-pressed="false">Fête des mères</button>
+              <button type="button" data-occasion="deuil" class="rounded-full border-2 border-framboise px-4 py-1 text-sm font-semibold text-framboise aria-pressed:bg-framboise aria-pressed:text-white" aria-pressed="false">Deuil</button>
+            </div>
         </fieldset>
         <ul id="liste-bouquets" class="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           <li class="overflow-hidden rounded-2xl bg-creme shadow-sm" data-occasions="plaisir merci">

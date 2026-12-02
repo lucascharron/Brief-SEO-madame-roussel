@@ -36,7 +36,8 @@ Les styles sont déjà compilés dans `dist/output.css`. Après avoir ajouté un
 
 ## Catalogue
 
-Les bouquets sont écrits dans `bouquets.html`, pour être lisibles sans JavaScript. `js/catalogue.js` ajoute
-le filtre par occasion à partir de la liste `occasions` de `data/bouquets.json`.
+Les bouquets et les boutons de filtre sont écrits dans `bouquets.html`, pour être lisibles sans JavaScript
+et pour que la page ne bouge pas au chargement. `js/catalogue.js` masque les cartes selon l'occasion choisie.
 
-Pour modifier un bouquet (nom, prix, texte), mettre à jour `bouquets.html` **et** `data/bouquets.json`.
+Pour modifier un bouquet (nom, prix, texte) ou une occasion, mettre à jour `bouquets.html` **et**
+`data/bouquets.json`.

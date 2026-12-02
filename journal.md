@@ -111,3 +111,10 @@ Pour chaque étape : ce que j'ai fait, ce que j'ai compris, ce qui m'a bloqué, 
   ajouté Open Graph, JSON-LD et les `canonical` en suivant le mémo, fait les commits.
 - **Compris :**
 - **Prochaine étape :** Lighthouse « après » et message à la cliente.
+
+### Mesures « après » et message à la cliente
+
+- **Fait :** six rapports « après » dans `audit/lighthouse-apres/`. SEO et accessibilité à 100 sur les six
+  pages ; performance de 99 à 100, sans baisse. Le décalage sur Bouquets (CLS 0,132, constat 23) a été corrigé : 0,029.
+- **IA :** lecture des rapports, tableau des scores, rédaction du message à la cliente (à relire).
+- **Compris :**

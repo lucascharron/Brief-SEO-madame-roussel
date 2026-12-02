@@ -58,3 +58,39 @@ Pour chaque étape : ce que j'ai fait, ce que j'ai compris, ce qui m'a bloqué, 
   confirmer le numéro, report des constats.
 - **Compris :**
 - **Prochaine étape :** inspecter les cinq autres pages.
+
+### Titres et descriptions des autres pages
+
+- **Fait :** constats 11 et 12. Titres retenus, à appliquer à l'étape des corrections :
+  - Accueil : Fleuriste à Blois | Fleurs Roussel
+  - Bouquets : Bouquets mariage et anniversaire à Blois | Fleurs Roussel
+  - Livraison : Livraison de fleurs à Blois | Fleurs Roussel
+  - Ateliers : Atelier floral à Blois | Fleurs Roussel
+  - Contact : Contact et horaires | Fleurs Roussel Blois
+  - Mentions légales : Mentions légales | Fleurs Roussel
+- **IA :** relecture des titres, variante proposée pour Bouquets (retenue), report des constats.
+- **Compris :**
+- **Descriptions :** proposées par l'IA, vérifiées par moi, consignées dans `prompts/descriptions.md`.
+
+### Page Livraison
+
+- **Fait :** constats 13 et 14. Corrections prévues : `h1` du logo en `p`, les trois `h4` en `h2` ;
+  ligne 60 : « Pour savoir si votre commune peut être livrée, contactez la boutique. » (lien sur « contactez la boutique »).
+- **IA :** deux formulations de lien proposées, report des constats.
+- **Compris :**
+
+### Page Bouquets
+
+- **Fait :** page testée sans JavaScript (catalogue vide). Constats 15 à 18 : catalogue dépendant du
+  JavaScript, descriptions et `alt` vides, notes internes lisibles dans `data/bouquets.json`.
+- **IA :** explication du test, exemple sur les notes à ne pas publier, report des constats.
+- **Compris :**
+- **Prochaine étape :** fichiers à la racine, partage Facebook, données structurées.
+
+### Fichiers à la racine et partage
+
+- **Fait :** constats 19 à 21 (pas de sitemap, pas d'Open Graph, pas de données structurées).
+  Question ajoutée pour la cliente sur les bouquets hors saison.
+- **IA :** relecture des 12 notes, recadrage de la capture du sitemap, report des constats.
+- **Compris :**
+- **Prochaine étape :** corrections, en commençant par les P1.

@@ -39,9 +39,20 @@ Priorités : **P1** empêche l'indexation, **P2** gêne le classement ou la comp
 | 8 | P2 | Accueil | Deux liens ne disent pas où ils mènent | `index.html`, ligne 125 : « en savoir plus » ; ligne 148 : « cliquez ici » | | |
 | 9 | P2 | Accueil | L'image principale pèse près de 4 Mo et retarde l'affichage (LCP : 20,7 s) | Onglet Réseau : `accueil.jpg`, 3 954 ko, 4000 × 4000 px ; [capture poids](captures/accueil-poids-image.png) ; [capture LCP](captures/accueil-performances.png) | | |
 | 10 | P2 | Contact | La page affiche un numéro de téléphone différent de celui de la cliente | `contact.html`, ligne 52 : 02 54 78 12 30 ; signature du message de Madame Roussel et pieds de page : 02 54 00 00 00 | | |
+| 11 | P2 | Bouquets, Livraison, Ateliers, Contact, Mentions légales | Les titres sont identiques ou trop vagues : ni le métier ni la ville | Ligne 6 : `<title>Fleurs Roussel</title>` (`bouquets.html`, `livraison.html`, `ateliers.html`), `Contact` (`contact.html`), `Mentions légales` (`mentions-legales.html`) | | |
+| 12 | P2 | Les six pages | La même meta description partout | Ligne 7 des six pages : `content="Bienvenue sur le site de Fleurs Roussel."` | | |
+| 13 | P2 | Livraison | Niveaux de titres sautés : des `h4` suivent directement le `h1` | `livraison.html`, `h1` ligne 40 ; `h4` lignes 45, 56 et 59 | | |
+| 14 | P2 | Livraison | Un lien ne dit pas où il mène | `livraison.html`, ligne 60 : « cliquez ici » | | |
+| 15 | P2 | Bouquets | Le catalogue n’existe qu’avec JavaScript : sans lui, aucun bouquet, prix ni image | `bouquets.html`, ligne 48 : `<ul id="liste-bouquets">` vide, remplie par `js/catalogue.js` ; [capture sans JavaScript](captures/bouquets-sans-javascript.png) | | |
+| 16 | P2 | Bouquets | Aucun des 12 bouquets n’a de description | `data/bouquets.json` : `"description": ""` | | |
+| 17 | P2 | Bouquets | Les images des bouquets du catalogue n’ont pas de texte alternatif | `data/bouquets.json` : `"alt": ""` ; `js/catalogue.js`, ligne 16 : `alt="${bouquet.alt}"` | | |
+| 18 | P2 | Bouquets | Le fichier public du catalogue contient des notes internes : informations personnelles sur une cliente et offre périmée | `data/bouquets.json`, champ `notes` de « Roses anciennes » (ligne 59) et de « Douceur de maman » (ligne 84) | | |
+| 19 | P2 | Tout le site | Pas de sitemap : la liste des pages n'est pas fournie aux robots | `http://localhost:8080/sitemap.xml` répond 404 ; `robots.txt` n'en indique aucun ; [capture](captures/sitemap-404.png) |  |  |
+| 20 | P3 | Les six pages | Pas de balises Open Graph : un partage sur Facebook n’affiche ni image ni texte | Aucun `og:` dans le code source ; message de la cliente | | |
+| 21 | P3 | Tout le site | Pas de données structurées décrivant la boutique | Aucun `ld+json` dans le code source | | |
 
 Les captures vont dans `audit/captures/`.
 
 ## 4. Questions pour la cliente
 
--
+- « Soleil d’automne » (septembre à novembre) et « Pivoine poudrée » (mai et juin) restent proposés à la commande hors saison : faut-il les masquer ou indiquer leur période ?

@@ -49,7 +49,7 @@ Priorités : **P1** empêche l'indexation, **P2** gêne le classement ou la comp
 | 18 | P2 | Bouquets | Le fichier public du catalogue contient des notes internes : informations personnelles sur une cliente et offre périmée | `data/bouquets.json`, champ `notes` de « Roses anciennes » (ligne 59) et de « Douceur de maman » (ligne 84) | Champ `notes` retiré du fichier publié (il reste dans l’historique git) | `fix: retirer les notes internes du catalogue public` |
 | 19 | P2 | Tout le site | Pas de sitemap : la liste des pages n'est pas fournie aux robots | `http://localhost:8080/sitemap.xml` répond 404 ; `robots.txt` n'en indique aucun ; [capture](captures/sitemap-404.png) | `sitemap.xml` créé avec les six pages ; déjà indiqué dans `robots.txt` (constat 1) | `feat: ajouter le sitemap.xml` |
 | 22 | P2 | Bouquets, Livraison, Ateliers, Contact, Mentions légales | Pas d’adresse officielle (`canonical`) | Aucune balise `rel="canonical"` dans le `head` de ces cinq fichiers ; repère du mémo des balises | `canonical` ajoutée à chacune des cinq pages | `fix: ajouter l’adresse canonical des autres pages` |
-| 20 | P3 | Les six pages | Pas de balises Open Graph : un partage sur Facebook n’affiche ni image ni texte | Aucun `og:` dans le code source ; message de la cliente | | |
+| 20 | P3 | Les six pages | Pas de balises Open Graph : un partage sur Facebook n’affiche ni image ni texte | Aucun `og:` dans le code source ; message de la cliente | Balises Open Graph sur les six pages (titre, description, adresse, image) | `feat: ajouter les balises Open Graph` |
 | 21 | P3 | Tout le site | Pas de données structurées décrivant la boutique | Aucun `ld+json` dans le code source | | |
 
 Les captures vont dans `audit/captures/`.

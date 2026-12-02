@@ -47,7 +47,7 @@ Priorités : **P1** empêche l'indexation, **P2** gêne le classement ou la comp
 | 16 | P2 | Bouquets | Aucun des 12 bouquets n’a de description | `data/bouquets.json` : `"description": ""` | | |
 | 17 | P2 | Bouquets | Les images des bouquets du catalogue n’ont pas de texte alternatif | `data/bouquets.json` : `"alt": ""` ; `js/catalogue.js`, ligne 16 : `alt="${bouquet.alt}"` | | |
 | 18 | P2 | Bouquets | Le fichier public du catalogue contient des notes internes : informations personnelles sur une cliente et offre périmée | `data/bouquets.json`, champ `notes` de « Roses anciennes » (ligne 59) et de « Douceur de maman » (ligne 84) | | |
-| 19 | P2 | Tout le site | Pas de sitemap : la liste des pages n'est pas fournie aux robots | `http://localhost:8080/sitemap.xml` répond 404 ; `robots.txt` n'en indique aucun ; [capture](captures/sitemap-404.png) |  |  |
+| 19 | P2 | Tout le site | Pas de sitemap : la liste des pages n'est pas fournie aux robots | `http://localhost:8080/sitemap.xml` répond 404 ; `robots.txt` n'en indique aucun ; [capture](captures/sitemap-404.png) | `sitemap.xml` créé avec les six pages ; déjà indiqué dans `robots.txt` (constat 1) | `feat: ajouter le sitemap.xml` |
 | 20 | P3 | Les six pages | Pas de balises Open Graph : un partage sur Facebook n’affiche ni image ni texte | Aucun `og:` dans le code source ; message de la cliente | | |
 | 21 | P3 | Tout le site | Pas de données structurées décrivant la boutique | Aucun `ld+json` dans le code source | | |
 

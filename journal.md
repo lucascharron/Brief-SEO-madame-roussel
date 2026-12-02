@@ -94,3 +94,11 @@ Pour chaque étape : ce que j'ai fait, ce que j'ai compris, ce qui m'a bloqué, 
 - **IA :** relecture des 12 notes, recadrage de la capture du sitemap, report des constats.
 - **Compris :**
 - **Prochaine étape :** corrections, en commençant par les P1.
+
+### Corrections P1 et sitemap
+
+- **Fait :** constats 1 à 3 corrigés (`robots.txt`, `noindex`, `canonical`), puis constat 19 (`sitemap.xml`).
+- **IA :** a écrit `robots.txt` et `sitemap.xml` à ma demande, vérifié mes modifications d'`index.html`,
+  réparé une erreur de son script dans l'audit, fait les commits.
+- **Compris :**
+- **Prochaine étape :** corrections P2.
